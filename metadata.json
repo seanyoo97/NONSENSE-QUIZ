@@ -1,0 +1,8 @@
+{
+  "name": "Nonsense Quiz",
+  "description": "신입사원 환영 넌센스 퀴즈 대회 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
